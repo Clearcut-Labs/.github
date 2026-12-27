@@ -13,7 +13,7 @@
 
 # Software that makes complex work feel clearer.
 
-Clearcut Labs is an independent software studio building focused tools for research, writing, local-first AI, and developer workflows. We care about useful details: transparent capabilities, understandable interfaces, practical automation, and giving people control over their work.
+Clearcut Labs is an independent software studio building focused tools for research, writing, local-first AI, and developer workflows. Our products prioritize clarity, user control, and practical workflows over hype.
 
 ## The Clearcut flow
 
