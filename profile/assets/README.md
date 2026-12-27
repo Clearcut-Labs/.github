@@ -7,3 +7,5 @@
 - \`prism-ai-card.svg\`: featured product card. Prism AI keeps its own product identity.
 
 The animated SVGs use native SVG animation and no external image, script, or font dependencies. They include accessible titles and descriptions.
+
+Legacy Prism AI Labs lockups have been retired from this shared organization asset folder. Prism AI keeps its own product wordmark and icon in the Prism AI repository.

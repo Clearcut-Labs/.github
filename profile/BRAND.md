@@ -8,7 +8,7 @@ Clearcut Labs is an independent software studio building research, writing, loca
 
 ## Mark
 
-The Clearcut mark is an angular, open C assembled from folded facets. It represents a deliberate cut through complexity and a clear opening. Use the vector artwork in this folder. Do not redraw it from screenshots or stretch it.
+The Clearcut mark is an angular, open C assembled from folded facets. It represents a deliberate cut through complexity and a clear opening. Use the vector artwork in this folder. The live GitHub organization avatar uses this mark. Do not redraw it from screenshots or stretch it.
 
 ## Palette
 
@@ -32,7 +32,7 @@ Use live text and system fallbacks: Inter, ui-sans-serif, system-ui, Segoe UI, A
 | Asset | Dimensions | Intended use |
 | --- | --- | --- |
 | `clearcut-avatar.svg` | 512 × 512 | Scalable avatar mark |
-| `clearcut-avatar-512.png` | 512 × 512 | Raster organization avatar upload |
+| GitHub organization avatar | 512 × 512 | Live avatar uses the Clearcut C mark; SVG source is `clearcut-avatar.svg` |
 | `clearcut-banner-dark.svg` | 1440 × 420 | GitHub organization banner, dark theme |
 | `clearcut-banner-light.svg` | 1440 × 420 | GitHub organization banner, light theme |
 | `prism-ai-card.svg` | 1200 × 360 | Featured product card |
