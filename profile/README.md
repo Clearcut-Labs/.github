@@ -1,41 +1,55 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/prismai-labs/.github/main/profile/assets/prism-logo-dark.svg#gh-dark-mode-only" width="620" alt="Prism AI Labs">
-  <img src="https://raw.githubusercontent.com/prismai-labs/.github/main/profile/assets/prism-logo-light.svg#gh-light-mode-only" width="620" alt="Prism AI Labs">
+ <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/clearcut-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/clearcut-banner-light.svg">
+    <img src="assets/clearcut-banner-dark.svg" width="100%" alt="Clearcut Labs: focused software, clear thinking.">
+  </picture>
 </p>
 
-# Prism AI Labs
+<p align="center">
+  <a href="https://github.com/Clearcut-Labs/Prism-Ai"><img src="https://img.shields.io/badge/FLAGSHIP-Prism%20AI-6D5AE6?style=for-the-badge" alt="Prism AI"></a>
+  <a href="https://github.com/orgs/Clearcut-Labs/repositories"><img src="https://img.shields.io/badge/STUDIO-Clearcut%20Labs-14A98B?style=for-the-badge" alt="Clearcut Labs"></a>
+</p>
 
-We build software for research, writing and developer workflows. Our flagship, **Prism AI**, pairs a Windows research workspace with LaTeX writing tools.
+# Software that makes complex work feel clearer.
 
-[Prism AI](#prism-ai) · [Developer tools](#developer-tools) · [Documentation](#documentation-and-demos) · [Contribute](#contribute)
+Clearcut Labs is an independent software studio building focused tools for research, writing, local-first AI, and developer workflows. We care about useful details: transparent capabilities, understandable interfaces, practical automation, and giving people control over their work.
 
-## Prism AI
+## Start here
 
-[**Prism AI for Windows**](https://github.com/prismai-labs/Prism-Ai) supports two connected stages of work.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Clearcut-Labs/Prism-Ai"><img src="https://raw.githubusercontent.com/Clearcut-Labs/.github/main/profile/assets/prism-ai-card.svg" width="100%" alt="Prism AI: research and writing workspace"></a>
+      <h3><a href="https://github.com/Clearcut-Labs/Prism-Ai">Prism AI</a></h3>
+      A Windows-first research and writing workspace. Organize projects and Markdown notes in Prism Chat, then develop LaTeX papers, presentations, and references in Prism Studio.
+      <br><br><a href="https://github.com/Clearcut-Labs/Prism-Ai/releases/latest">Download for Windows</a> · <a href="https://clearcut-labs.github.io/Prism-Ai/browser-demo.html">Try the browser workspace</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Clearcut-Labs/prism-zero">Prism Zero</a></h3>
+      An offline-first Python toolkit for candidate generation, explicit rule checks, and curated training data.
+      <br><a href="https://github.com/Clearcut-Labs/prism-zero#quick-start">Open quickstart</a>
+      <hr>
+      <h3><a href="https://github.com/Clearcut-Labs/prism-git-panic">Prism Git Panic</a></h3>
+      A read-only-first Rust CLI for inspecting Git reflogs and preserving recoverable work.
+      <br><a href="https://github.com/Clearcut-Labs/prism-git-panic">Explore repository</a>
+      <hr>
+      <h3><a href="https://github.com/Clearcut-Labs/prism-sdk">Prism SDK</a></h3>
+      A small TypeScript helper for constructing endpoint URLs.
+      <br><a href="https://github.com/Clearcut-Labs/prism-sdk">Explore SDK</a>
+    </td>
+  </tr>
+</table>
 
-| Prism Chat | Prism Studio |
-| --- | --- |
-| Organize projects, conversations, source material and Markdown notes. | Draft LaTeX papers and presentations, manage BibTeX references and compile PDFs. |
+## How we work
 
-[Get the Windows release](https://github.com/prismai-labs/Prism-Ai/releases/latest) · [Try the browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Read the first-session guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md)
+- **Clarity over hype.** We describe what works today and label prototypes, previews, and planned features accurately.
+- **User control.** Local-first options and reviewable changes matter.
+- **Practical engineering.** We value small interfaces, understandable workflows, and automation that can be inspected.
+- **Open collaboration.** Issues and pull requests are welcome; start with the repository that owns the behavior you want to change.
 
-The browser demo starts with sample content. The desktop apps have separate AI settings.
+## Quick links
 
-## Developer tools
+[All repositories](https://github.com/orgs/Clearcut-Labs/repositories) · [Prism AI releases](https://github.com/Clearcut-Labs/Prism-Ai/releases) · [Organization discussions](https://github.com/orgs/Clearcut-Labs/discussions) · [Contribution guide](https://github.com/Clearcut-Labs/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/Clearcut-Labs/.github/blob/main/SECURITY.md)
 
-| Project | Purpose | Start |
-| --- | --- | --- |
-| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Python toolkit for generating and checking candidate outputs | [Quick start](https://github.com/prismai-labs/prism-zero#quick-start) |
-| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | Rust CLI for inspecting local reflogs and previewing recovery | [User guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) |
-| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | TypeScript endpoint URL helper | [Usage example](https://github.com/prismai-labs/prism-sdk#usage-example) |
-
-## Documentation and demos
-
-- [Prism Docs](https://github.com/prismai-labs/prism-docs) indexes maintained project guides.
-- [Prism Web Workspace](https://github.com/prismai-labs/pr) is a separate React and Vite browser demo. [Open the demo](https://prismai-labs.github.io/pr/).
-
-## Contribute
-
-Choose the repository that owns the behavior you want to improve. Read the [shared contribution guide](https://github.com/prismai-labs/.github/blob/main/CONTRIBUTING.md) and the project README first. For product feedback, visit [Prism AI issues](https://github.com/prismai-labs/Prism-Ai/issues) or [Discussions](https://github.com/prismai-labs/Prism-Ai/discussions).
-
-We label previews and experiments, link to maintained guides and describe where a workflow depends on a configured external provider.
+<p align="center"><sub>Clearcut Labs · Focused software. Clear thinking.</sub></p>

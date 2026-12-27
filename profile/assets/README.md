@@ -1,14 +1,7 @@
-# Prism AI Labs artwork
+# Clearcut Labs assets
 
-**Editable SVG sources for the organization profile.** Match the artwork to the background and placement.
+- `clearcut-avatar.svg` and `clearcut-avatar-512.png`: upload-ready organization mark.
+- `clearcut-banner-dark.svg` and `clearcut-banner-light.svg`: theme-aware organization banners.
+- `prism-ai-card.svg`: featured product card. Prism AI keeps its own product identity.
 
-| Placement | Source |
-| --- | --- |
-| Compact avatar | [Prism mark](prism-mark.svg) |
-| Wordmark | [Dark](prism-logo-dark.svg) · [Light](prism-logo-light.svg) |
-| Profile banner | [Dark](prism-banner-dark.svg) · [Light](prism-banner-light.svg) |
-| Social preview composition | [1200 × 630 artwork](prism-social-preview.svg) |
-
-The banner sources are 1440 × 420. Keep the symbol proportional, retain text labels and leave clear space around the mark. Export the social composition to a supported image format before uploading it.
-
-[Brand guide](../BRAND.md) · [Organization profile](../README.md)
+All SVGs use live text, system font fallbacks, and no external image or font dependencies.
