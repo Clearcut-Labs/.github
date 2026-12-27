@@ -1,19 +1,12 @@
-# Prism AI Labs organization files
+# Clearcut Labs shared organization files
 
-This repository maintains the shared GitHub presentation and community files for [Prism AI Labs](https://github.com/prismai-labs).
-
-## Find the right file
+This repository maintains the public organization profile, brand assets, and shared community guidance for [Clearcut Labs](https://github.com/Clearcut-Labs).
 
 | Area | Location | Use |
 | --- | --- | --- |
-| Organization homepage | [profile/README.md](profile/README.md) | Public product and project overview |
-| Brand guide | [profile/BRAND.md](profile/BRAND.md) | Color, typography and usage guidance |
-| Artwork | [profile/assets](profile/assets/README.md) | Editable wordmarks, banners and social artwork |
+| Organization profile | [profile/README.md](profile/README.md) | Public landing page and project launchpad |
+| Brand guide | [profile/BRAND.md](profile/BRAND.md) | Mark, color, typography, and usage guidance |
+| Artwork | [profile/assets](profile/assets/README.md) | Editable SVG banners, avatar, and product card |
 | Community | [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Shared contribution expectations |
-| Templates | [Issue reports](ISSUE_TEMPLATE) · [Pull requests](PULL_REQUEST_TEMPLATE.md) | Starting points for project feedback |
 
-## Make a change
-
-Update the profile for organization-wide positioning and links. Keep installation instructions and product behavior in the repository that owns them. Check the light and dark artwork variants when changing the profile.
-
-[Browse the public project portfolio](profile/README.md) · [Read the contribution guide](CONTRIBUTING.md)
+Keep organization-wide positioning and portfolio links here. Product behavior, installation steps, and release details belong in the repository that owns them.
