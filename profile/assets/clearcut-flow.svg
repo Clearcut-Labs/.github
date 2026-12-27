@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">The Clearcut flow</title>
+  <desc id="desc">An animated path connecting explore, organize, build, and ship.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071219"/><stop offset="1" stop-color="#102A31"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9BFFE5"/><stop offset=".55" stop-color="#54EBCB"/><stop offset="1" stop-color="#27BBA0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#86BDB2" stroke-opacity=".10"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="328" rx="22" fill="url(#bg)" stroke="#28675D" stroke-opacity=".85" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="328" rx="22" fill="url(#grid)"/>
+  <text x="40" y="44" fill="#72E8CE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">A CLEARER WAY THROUGH COMPLEX WORK</text>
+  <text x="40" y="82" fill="#F4FBF8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">Move from signal to something useful.</text>
+  <text x="1160" y="46" text-anchor="end" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="11">THE STUDIO LOOP / 01</text>
+  <path d="M150 180H1050" stroke="#24463F" stroke-width="9" stroke-linecap="round"/>
+  <path d="M150 180H1050" stroke="url(#mint)" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 18">
+    <animate attributeName="stroke-dashoffset" values="0;-56" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="8" fill="#9BFFE5" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M150 180H1050"/>
+  </circle>
+  <circle r="4" fill="#F4FBF8"><animateMotion dur="6s" repeatCount="indefinite" path="M150 180H1050"/></circle>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(150 180)">
+      <circle r="38" fill="#0B2928" stroke="#54EBCB" stroke-width="2"/>
+      <circle r="47" fill="none" stroke="#54EBCB" stroke-opacity=".35">
+        <animate attributeName="r" values="42;54;42" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".45;.08;.45" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M-13 -8h26v22h-26z M-7 -14h14 M-7 0h14 M-7 7h9" fill="none" stroke="#9BFFE5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="76" fill="#F4FBF8" font-size="16" font-weight="700">EXPLORE</text>
+      <text y="98" fill="#92AAA5" font-size="12">Find the signal</text>
+    </g>
+    <g transform="translate(450 180)">
+      <circle r="38" fill="#0B2928" stroke="#54EBCB" stroke-width="2"/>
+      <circle r="47" fill="none" stroke="#54EBCB" stroke-opacity=".35">
+        <animate attributeName="r" values="42;54;42" dur="3s" begin=".75s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".45;.08;.45" dur="3s" begin=".75s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M-14 -12h28v7h-28z M-14 0h28v7h-28z M-14 12h19v7h-19z" fill="none" stroke="#9BFFE5" stroke-width="2" stroke-linejoin="round"/>
+      <text y="76" fill="#F4FBF8" font-size="16" font-weight="700">ORGANIZE</text>
+      <text y="98" fill="#92AAA5" font-size="12">Shape the work</text>
+    </g>
+    <g transform="translate(750 180)">
+      <circle r="38" fill="#0B2928" stroke="#54EBCB" stroke-width="2"/>
+      <circle r="47" fill="none" stroke="#54EBCB" stroke-opacity=".35">
+        <animate attributeName="r" values="42;54;42" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".45;.08;.45" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <path d="m-14 13 8-27 8 17 6-10 7 20z" fill="none" stroke="#9BFFE5" stroke-width="2" stroke-linejoin="round"/>
+      <text y="76" fill="#F4FBF8" font-size="16" font-weight="700">BUILD</text>
+      <text y="98" fill="#92AAA5" font-size="12">Make it useful</text>
+    </g>
+    <g transform="translate(1050 180)">
+      <circle r="38" fill="#0B2928" stroke="#54EBCB" stroke-width="2"/>
+      <circle r="47" fill="none" stroke="#54EBCB" stroke-opacity=".35">
+        <animate attributeName="r" values="42;54;42" dur="3s" begin="2.25s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".45;.08;.45" dur="3s" begin="2.25s" repeatCount="indefinite"/>
+      </circle>
+      <path d="m-15 0 10 10 20-23" fill="none" stroke="#9BFFE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="76" fill="#F4FBF8" font-size="16" font-weight="700">SHIP</text>
+      <text y="98" fill="#92AAA5" font-size="12">Share the result</text>
+    </g>
+  </g>
+  <path d="M40 286H1160" stroke="#28675D" stroke-opacity=".55"/>
+  <text x="40" y="310" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.3">CLARITY</text>
+  <text x="600" y="310" text-anchor="middle" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.3">FOCUS</text>
+  <text x="1160" y="310" text-anchor="end" fill="#72E8CE" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.3">DELIVERY</text>
+</svg>

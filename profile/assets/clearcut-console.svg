@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Inside the Clearcut studio</title>
+  <desc id="desc">An animated terminal illustration showing explore, build, verify, and ship as a repeating studio workflow.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071219"/><stop offset="1" stop-color="#102A31"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#54EBCB" stop-opacity="0"/><stop offset=".5" stop-color="#9BFFE5" stop-opacity=".8"/><stop offset="1" stop-color="#54EBCB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="268" rx="18" fill="url(#panel)" stroke="#28675D" stroke-width="2"/>
+  <path d="M1 48H1199" stroke="#28675D" stroke-opacity=".75"/>
+  <circle cx="30" cy="25" r="6" fill="#FF6B66"/><circle cx="52" cy="25" r="6" fill="#F6C65B"/><circle cx="74" cy="25" r="6" fill="#54EBCB"/>
+  <text x="600" y="30" text-anchor="middle" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="12">clearcut@studio  ·  ~/workflows</text>
+  <circle cx="1158" cy="25" r="4" fill="#54EBCB"><animate attributeName="opacity" values="1;.3;1" dur="1.7s" repeatCount="indefinite"/></circle>
+  <text x="36" y="83" fill="#9BFFE5" font-family="ui-monospace,monospace" font-size="15">$ clearcut rhythm --today</text>
+  <g font-family="ui-monospace,monospace" font-size="14">
+    <text x="36" y="120" fill="#92AAA5">[01]</text><text x="92" y="120" fill="#F4FBF8">explore</text><text x="210" y="120" fill="#72E8CE">collect signal, ask better questions</text>
+    <text x="36" y="151" fill="#92AAA5">[02]</text><text x="92" y="151" fill="#F4FBF8">build</text><text x="210" y="151" fill="#72E8CE">turn the useful idea into a tool</text>
+    <text x="36" y="182" fill="#92AAA5">[03]</text><text x="92" y="182" fill="#F4FBF8">verify</text><text x="210" y="182" fill="#72E8CE">test the details, keep changes reviewable</text>
+    <text x="36" y="213" fill="#92AAA5">[04]</text><text x="92" y="213" fill="#F4FBF8">ship</text><text x="210" y="213" fill="#72E8CE">document clearly, share the result</text>
+  </g>
+  <rect x="808" y="82" width="350" height="132" rx="12" fill="#0B2026" stroke="#28675D"/>
+  <text x="832" y="110" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">STUDIO STATUS</text>
+  <rect x="832" y="124" width="302" height="8" rx="4" fill="#193B3D"/>
+  <rect x="832" y="124" width="302" height="8" rx="4" fill="url(#scan)">
+    <animate attributeName="x" values="832;1134;832" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">
+    <circle cx="840" cy="157" r="4" fill="#54EBCB"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="854" y="161" fill="#D1E3DE">Focused work, clear outcomes</text>
+    <circle cx="840" cy="185" r="4" fill="#54EBCB"><animate attributeName="opacity" values="1;.35;1" dur="2s" begin=".6s" repeatCount="indefinite"/></circle>
+    <text x="854" y="189" fill="#92AAA5">Review before release</text>
+  </g>
+  <text x="36" y="246" fill="#92AAA5" font-family="ui-monospace,monospace" font-size="12">$ ready<span fill="#9BFFE5"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite">_</animate></span></text>
+  <text x="1160" y="246" text-anchor="end" fill="#72E8CE" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">FOCUSED SOFTWARE · CLEAR THINKING</text>
+</svg>
