@@ -50,7 +50,7 @@ Clearcut Labs is an independent software studio building focused tools for resea
 ## Inside the studio
 
 <p align="center">
-  <img src="assets/clearcut-console.svg" width="100%" alt="Animated Clearcut Labs console showing the studio's build, test, review, and release rhythm.">
+  <img src="https://raw.githubusercontent.com/Clearcut-Labs/.github/main/profile/assets/clearcut-console.svg" width="100%" alt="Animated Clearcut Labs console showing the studio's build, test, review, and release rhythm.">
 </p>
 
 ## How we work
