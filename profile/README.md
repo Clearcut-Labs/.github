@@ -11,7 +11,7 @@
   <a href="https://github.com/orgs/Clearcut-Labs/repositories"><img src="https://img.shields.io/badge/STUDIO-Clearcut%20Labs-14A98B?style=for-the-badge" alt="Clearcut Labs"></a>
 </p>
 
-# Software that makes complex work feel clearer.
+# Software that makes complex work feel clearer
 
 Clearcut Labs is an independent software studio building focused tools for research, writing, local-first AI, and developer workflows. Our products prioritize clarity, user control, and practical workflows over hype.
 
